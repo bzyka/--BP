@@ -20,5 +20,6 @@
 не менее трёх различных видов промежуточных событий (например: сообщение, таймер, условие; допускаются как встроенные, так и граничные события - в зависимости от логики процесса),
 минимум один детализированный подпроцесс.
 
-[Idef0.pdf](https://github.com/user-attachments/files/23386877/Idef0.pdf)
+<img width="879" height="697" alt="image" src="https://github.com/user-attachments/assets/a2b44fbe-97a2-4426-804d-5934ca2a9ef4" />
+
 <img width="7560" height="2880" alt="Итог" src="https://github.com/user-attachments/assets/a127e29b-09a6-4d1e-8bd0-e34e89b44612" />
